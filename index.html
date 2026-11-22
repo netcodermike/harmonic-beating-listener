@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hear and see the amplitude beating that arises when two nearby tones are combined.">
+  <title>Harmonic Beating Listener</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<main>
+  <div class="heading">
+    <div><h1>Harmonic Beating Listener</h1><p>Hear and see the amplitude beating that arises when two nearby tones are combined.</p></div>
+    <a href="https://github.com/netcodermike/harmonic-beating-listener">Project source ↗</a>
+  </div>
+  <div class="workspace">
+    <section class="panel stage" aria-label="Project workspace">
+      <canvas width="760" height="380" aria-label="Amplitude envelope of two combined tones"></canvas>
+      <p id="reading" role="status"></p>
+    </section>
+    <section class="panel controls" aria-label="Controls">
+      <form id="settings"><label for="first">First tone<output id="first-value" for="first"></output><input id="first" type="range" min="180" max="700" step="1" value="440"></label><label for="second">Second tone<output id="second-value" for="second"></output><input id="second" type="range" min="180" max="700" step="1" value="445"></label><button id="listen" type="button">Play both tones</button><p>Bring the two frequencies close together to hear slow changes in loudness.</p></form>
+    </section>
+  </div>
+</main>
+</body>
+</html>
