@@ -12,7 +12,7 @@ Run the following command in this repository and open [localhost:8000](http://lo
 
     python -m http.server 8000
 
-The graph shows the normalized magnitude envelope of two equal-amplitude sine tones. The beat rate is their absolute frequency difference. The Web Audio demo plays three seconds when requested.
+The graph shows the normalized magnitude envelope of two sine tones. Adjust the second tone's level to hear and see shallower beats. The displayed beat rate is their absolute frequency difference when both are present. At large differences the plot zooms in to six cycles so the shape stays legible. The Web Audio demo plays three seconds when requested.
 
 ## Verify
 
