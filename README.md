@@ -19,3 +19,11 @@ The graph shows the normalized magnitude envelope of two sine tones. Adjust the 
 Run the following command with Node.js 22 or newer.
 
     node --test
+
+## Tuning studies (browser)
+
+Compare the signed interval in cents alongside the beat rate.
+
+Choose **Capture A** below the workspace, adjust the controls, then choose **Capture B**. The two snapshots stay fixed while you experiment. Replace B to try another variation. A new A starts a fresh pair. Clear pair discards both without changing the current view. Captures are local to this page and disappear on reload.
+
+![Two captured browser results](docs/comparison.webp)
